@@ -1,11 +1,10 @@
-Welcome to the reinstall_setup wiki!
+# Welcome to the reinstall_setup wiki!
 
-[[Installation guide|Installation-and-Setup]] | [[Creating your own submenu|Custom-submenus]
+[Installation guide](Installation-and-Setup.md) | [Creating your own submenu](Custom-submenus.md)
 
 ### Why/About this project
-I have switched to Linux for home usage years ago and I am generally very happy with that move. However as Linux gives you an ability to modify anything you want, that could sometimes cause a big disaster which leads to need for re-installing your system.
-While backups are all cool, but there are some elements that could require your manual adjustments on a fresh system, like your custom system services, timers etc.
+I switched to Linux for home usage years ago and am generally very happy with that move. However, Linux's flexibility can sometimes lead to big disasters, necessitating a system reinstallation.
 
-To lower frustrations I have decided to create this small script to help me put it all back together the way I want.
+While backups are helpful, some elements require manual adjustments on a fresh system, like custom system services and timers. To reduce frustration, I created this small script to help put everything back together the way I want.
 
 ![Main Menu Screenshot](images/main_menu.png)
