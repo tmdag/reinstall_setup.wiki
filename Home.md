@@ -1,6 +1,6 @@
 Welcome to the reinstall_setup wiki!
 
-[[Installation guide|Installation-and-Setup]] | [[Creating your own submenu|Custom_submenus]
+[[Installation guide|Installation-and-Setup]] | [[Creating your own submenu|Custom-submenus]
 
 ### Why/About this project
 I have switched to Linux for home usage years ago and I am generally very happy with that move. However as Linux gives you an ability to modify anything you want, that could sometimes cause a big disaster which leads to need for re-installing your system.
