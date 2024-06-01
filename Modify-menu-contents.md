@@ -14,9 +14,6 @@ setup_recursive_search(){
 setup_clock_24h(){
 }
 
-setup_fractional_scaling(){
-}
-
 apply_selected_gnome_settings() {
 }
 
