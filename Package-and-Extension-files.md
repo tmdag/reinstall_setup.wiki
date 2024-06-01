@@ -20,9 +20,16 @@ $ dnf repoquery --qf "@%{repoid} %{name}" htop
 ```
 
 ## Flatpak package list
-Navigate to 'Custom Flatpak packages' section
+You can automatically fill out the contents of flatpak-packages.txt file base on your system current installed packages. You can simply do that by navigating to 'Custom Flatpak packages' menu and selecting "Update Flatpak package list"
 ![flatpak package list screenshot](images/flatpak_packages_menu.png)
 
+You can also manually edit contents of the flatpak-packages.txt with text editor of your choice as well.
+Generated file is in a typical flatpak unique identifier format `org.example.app`.
+To check identifier of flatpak package, you can also use [Flathub.org](https://flathub.org)
+Simply seach for package in question and check provided link:
+
+Example:
+Spotiy app: `https://flathub.org/apps/com.spotify.Client` would be `com.spotify.Client`
 
 ## Gnome extension package list
 Navigate to 'Gnome extensions' section
