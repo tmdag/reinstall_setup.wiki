@@ -29,14 +29,14 @@ If you want to add your own setting to the list, first create new function with 
 
 ```bash
 enable_win_click_resize(){
-	gsettings set org.gnome.desktop.wm.preferences resize-with-right-button true
+    gsettings set org.gnome.desktop.wm.preferences resize-with-right-button true
 }
 ```
 it is also good idea to add logging for better debugging. Main script file `init_system.sh` has function called `log_action()` which stores info in a `setup_log.txt` file. So lets add it:
 ```bash
 enable_win_click_resize(){
     log_action "Enabling resize windows with right button click"
-	gsettings set org.gnome.desktop.wm.preferences resize-with-right-button true
+    gsettings set org.gnome.desktop.wm.preferences resize-with-right-button true
 }
 ```
 next, we have to add an entry to the menu itself, edit `apply_selected_gnome_settings()` function to add descriptive information about this menu entry. 
@@ -72,7 +72,7 @@ apply_selected_gnome_settings() {
             3) enable_battery_percentage ;;
             4) enable_window_buttons ;;
             5) setup_fractional_scaling ;;
-			6) enable_win_click_resize ;;
+            6) enable_win_click_resize ;;
             *) log_action "Invalid selection: $selection" ;;
         esac
     done
