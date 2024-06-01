@@ -15,3 +15,4 @@ cd ~/Downloads/reinstall_setup
 ./init_system.sh
 ```
 
+Next, you may want to investigate, how to create your own, custom subpage here: [[Creating your own submenu|Custom-submenus]]
