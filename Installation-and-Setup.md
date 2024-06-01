@@ -1,7 +1,7 @@
 This guide will take you through the process of installing the script and setting it up for your own, custom needs
 
 ## Installation
-Navigate to the folder where you want to download this script
+Navigate to the folder where you want to download this script. Script will install some additional packages (dialog and midnight commander) upon running.
 
 ```bash
 cd ~/Downloads
