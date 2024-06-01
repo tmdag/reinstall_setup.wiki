@@ -1,0 +1,1 @@
+This guide will take you through the process of installing the script and setting it up for your own, custom needs
