@@ -7,3 +7,5 @@ I have switched to Linux for home usage years ago and I am generally very happy 
 While backups are all cool, but there are some elements that could require your manual adjustments on a fresh system, like your custom system services, timers etc.
 
 To lower frustrations I have decided to create this small script to help me put it all back together the way I want.
+
+![Main Menu Screenshot](images/main_menu.png)
