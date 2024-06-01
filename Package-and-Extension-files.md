@@ -43,6 +43,16 @@ You can automatically fill out the contents of gnome-extensions.txt file base on
 ![gnome extensions screenshot](images/gnome_extensions_menu.png)
 
 Generated file is in a gnome extension uuid format `<extension-identifier>@<author-identifier>`. You can manually edit file `gnome-extensions.txt` with any text editor of your choice, You can also use built in menu option 'Edit extension list file', but you need to follow the format mentioned above.
+```bash
+window-list@gnome-shell-extensions.gcampax.github.com
+places-menu@gnome-shell-extensions.gcampax.github.com
+launch-new-instance@gnome-shell-extensions.gcampax.github.com
+dash-to-panel@jderose9.github.com
+apps-menu@gnome-shell-extensions.gcampax.github.com
+appindicatorsupport@rgcjonas.gmail.com
+freon@UshakovVasilii_Github.yahoo.com
+background-logo@fedorahosted.org
+```
 
 uuid for installed extensions could be obtained with the command
 ```bash
