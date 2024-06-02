@@ -5,14 +5,14 @@ Example:
 ```bash
 menu_option_A(){
     clear
-	log_action "menu option A triggered"
+    log_action "menu option A triggered"
 
     # Action for menu optionA
 
     # capture log using "&>> $LOG_FILE"
     # sudo dnf install -y myapp &>> $LOG_FILE
 
-	notify  "menu option A finished"
+    notify  "menu option A finished"
 }
 ```
 
@@ -38,7 +38,7 @@ source your newly created submenu with name of your choice:
 # Source external scripts
 source ./scripts/my_new_awesome_submenu.sh
 ```
-Add your new, custom menu to the main menu, make sure you keep ordered numbering at the beginning, in this example I have added it under #10 and pushed rest of the menu elements to keep them in order.
+Add your new, custom menu to the main menu, make sure you keep ordered numbering at the beginning, in this Example I have added it under #10 and pushed rest of the menu elements to keep them in order.
 ```bash
 # Options for the main menu
 MAIN_OPTIONS=(
@@ -46,10 +46,10 @@ MAIN_OPTIONS=(
     2 "Install GFX Software         [ Gimp, Blender etc               ]"
     3 "Install Additional Software  [ VS Code, Sublime, Chrome etc.   ]"
     4 "Gnome settings               [ window buttons, dpi etc.        ]"
-    5 "Gnome extensions             [ Install Gnome Extensions        ]"
+    5 "Gnome Extensions             [ Install Gnome Extensions        ]"
     6 "Misc settings                [ MPlay desktop                   ]"
-    7 "Custom DNF packages          [ from dnf-packages.txt           ]"
-    8 "Custom Flatpack packages     [ from flatpak-packages.txt       ]"
+    7 "Custom DNF Packages          [ from `dnf-packages.txt`           ]"
+    8 "Custom Flatpack packages     [ from `flatpak-packages.txt`       ]"
     9 "Personal setups              [ Specific for my configuration   ]"
     10 "My Awesome new subpage      [ This is my new subpage!!        ]"
     11 "Utilities                   [ Check log file, browse mc       ]"

@@ -2,28 +2,28 @@ This is the guide for setting up and managing Package and Extension files
 reinstall_setup tool has an ability to automatically fill out contents of package and extension files based on the current system setup.
 
 ## DNF package list
-You can automatically fill out the contents of dnf-packages.txt file base on your system current user-installed packages. You can simply do that by navigating to 'Custom DNF packages' menu and selecting "Update DNF package list"
+You can automatically fill out the contents of `dnf-packages.txt` file based on your currently installed user packages. You can simply do that by navigating to 'Custom DNF Packages' menu and selecting "Update DNF package list"
 ![dnf package list screenshot](images/dnf_packages_menu.png)
 
-Generated file is in a format `@repo_name package_name`. This way we can verify exstance of the repo before trying to install the package. 
+Generated file is in a format `@repo_name package_name`. This way we can verify exstance of the repository before attempting to install the package. 
 ```bash
 @rpmfusion-nonfree-steam steam
 @sublime-text sublime-text
 @updates darktable
 @updates gimp
 ```
-You can manually edit file `dnf-packages.txt` with any text editor of your choice, You can also use built in menu option 'Edit dnf list file', but you need to follow the format mentioned above. You can manually check information about the package by using `dnf repoquery --qf "@%{repoid} %{name}" <package_name>`
+You can manually edit the file ``dnf-packages.txt`` with any text editor of your choice, You can also use the built-in menu option 'Edit DNF list file', but you need to follow the format mentioned above. You can manually check information about a package by using `dnf repoquery --qf "@%{repoid} %{name}" <package_name>`
 
 ```bash
 $ dnf repoquery --qf "@%{repoid} %{name}" htop
 @fedora htop
 ```
 
-## Flatpak package list
-You can automatically fill out the contents of flatpak-packages.txt file base on your system current installed packages. You can simply do that by navigating to 'Custom Flatpak packages' menu and selecting "Update Flatpak package list"
+## Flatpak Package List
+You can automatically fill out the contents of `flatpak-packages.txt` file based on your system current installed packages. You can simply do that by navigating to 'Custom Flatpak Packages' menu and selecting "Update Flatpak Package List"
 ![flatpak package list screenshot](images/flatpak_packages_menu.png)
 
-Generated file is in a typical flatpak unique identifier format `org.example.app`.You can manually edit file `flatpak-packages.txt` with any text editor of your choice, You can also use built in menu option 'Edit dnf list file', but you need to follow the format mentioned above. 
+The generated file is in the typical Flatpak unique identifier format `org.Example.app`.You can manually edit the file ``flatpak-packages.txt`` with any text editor of your choice, You can also use the built-in menu option 'Edit DNF list file', but you need to follow the format mentioned above. 
 ```bash
 com.discordapp.Discord
 com.slack.Slack
@@ -33,16 +33,16 @@ org.signal.Signal
 org.videolan.VLC
 ```
 To manually check identifier of flatpak package, you can also use [Flathub.org](https://flathub.org)
-Simply seach for package in question and check provided link:
+Simply search for the package in question and check provided link:
 
 Example:
-Spotiy app: `https://flathub.org/apps/com.spotify.Client` would be `com.spotify.Client`
+Spotify app: `https://flathub.org/apps/com.spotify.Client` is `com.spotify.Client`
 
-## Gnome extension package list
-You can automatically fill out the contents of gnome-extensions.txt file base on your system current installed extensions. You can simply do that by navigating to 'Gnome extensions' menu and selecting "Update Extension list"
+## Gnome Extension Package List
+You can automatically fill out the contents of `gnome-extensions.txt` file based on your system current installed extensions. You can simply do that by navigating to 'Gnome Extensions' menu and selecting "Update Extension list"
 ![gnome extensions screenshot](images/gnome_extensions_menu.png)
 
-Generated file is in a gnome extension uuid format `<extension-identifier>@<author-identifier>`. You can manually edit file `gnome-extensions.txt` with any text editor of your choice, You can also use built in menu option 'Edit extension list file', but you need to follow the format mentioned above.
+Generated file is in a gnome extension UUID format `<extension-identifier>@<author-identifier>`. You can manually edit the file ``gnome-extensions.txt`` with any text editor of your choice, You can also use the built-in menu option 'Edit extension list file', but you need to follow the format mentioned above.
 ```bash
 window-list@gnome-shell-extensions.gcampax.github.com
 places-menu@gnome-shell-extensions.gcampax.github.com
@@ -54,7 +54,7 @@ freon@UshakovVasilii_Github.yahoo.com
 background-logo@fedorahosted.org
 ```
 
-uuid for installed extensions could be obtained with the command
+UUID for installed extensions can be obtained with the command:
 ```bash
 gnome-extensions list
 ```
@@ -64,9 +64,9 @@ ls ~/.local/share/gnome-shell/extensions/ #User-specific extensions
 ls /usr/share/gnome-shell/extensions/ #System-wide extensions
 ```
 
-If you don't know uuid of your extension,and don't have it installed and would like to find it out manually, one way would be to download extnsion in question, unzip and check its `metadata.json` file.
+If you don't know UUID of your extension,and don't have it installed and would like to find it out manually, one way is to download the extension in question, unzip and check its `metadata.json` file.
 Example:
-For `https://extensions.gnome.org/extension/6/applications-menu/`, metadata.json: 
+For `https://extensions.gnome.org/extension/6/applications-menu/`, the `metadata.json` file: 
 ```bash
 {
   "_generated": "Generated by SweetTooth, do not edit",
@@ -83,8 +83,8 @@ For `https://extensions.gnome.org/extension/6/applications-menu/`, metadata.json
     "46"
   ],
   "url": "https://gitlab.gnome.org/GNOME/gnome-shell-extensions",
-  "uuid": "apps-menu@gnome-shell-extensions.gcampax.github.com",
+  "UUID": "apps-menu@gnome-shell-extensions.gcampax.github.com",
   "version": 59
 }
 ```
-extracting uuid from file above would be `apps-menu@gnome-shell-extensions.gcampax.github.com`
+extracting UUID from file above is `apps-menu@gnome-shell-extensions.gcampax.github.com`
